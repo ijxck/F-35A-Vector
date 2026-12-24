@@ -83,8 +83,8 @@ To be updated before launch.
 Press f1 and find this mod in the settings menu.
 
 Settings are in `BepInEx\config`:
-- vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
-- vector2080.wingman.cfg`: drones
+- `vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
+- `vector2080.wingman.cfg`: drones
 
 ## Early access notes
 
