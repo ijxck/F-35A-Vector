@@ -1,4 +1,4 @@
-# F-35A Vector: Early Access (v0.54.6)
+# F-35A Vector: Preview Build (v0.54.6)
 
 *Canonically upgraded to dominate the battlefield of the 2080s*
 
@@ -81,7 +81,7 @@ Settings are in `BepInEx\config`:
 - `isaac.vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
 - `isaac.vector2080.wingman.cfg`: drones
 
-## Early access notes
+## Preview build notes
 
 - Test in single player. Remove the mod before joining multiplayer.
 - Some display labels are decorative, and a few warning lamps only light during TEST.
