@@ -1,136 +1,232 @@
-<div align="center">
+F-35A VECTOR
 
-F-35A VECTOR 2080
+A next-generation aircraft modification for Nuclear Option
 
-First look. First shot. Never alone.
-
-</div>
+Canonically upgraded to dominate the battlefield of the 2080s.
 
 ⸻
 
 Overview
 
-The F-35A Vector brings a new generation of aerial warfare to Nuclear Option.
+First look. First shot. Never alone.
 
-Built around stealth, sensor fusion, electronic warfare and autonomous combat systems, this interpretation of the F-35A expands beyond the capabilities of its real-world counterpart, exploring what the aircraft could become in a future battlespace.
+What would the F-35A Lightning II look like if it remained operational well into the 2080s?
 
-Command autonomous wingmen, intercept incoming missiles with directed-energy defences, operate an interactive panoramic cockpit and maintain situational awareness through an advanced helmet-mounted display.
+The F-35A Vector is a fictional evolution of the Lightning II, reimagined for the technological landscape of Nuclear Option. Combining advanced stealth characteristics, electronic warfare, directed-energy defences and autonomous collaborative combat aircraft, Vector brings an entirely different approach to aerial combat.
 
-This is not intended to be a strictly realistic recreation of the F-35A. It is a fictional, next-generation evolution of the aircraft, designed around the gameplay and technological setting of Nuclear Option.
+Command your own flight of loyal wingmen. Intercept incoming missiles with directed energy. See through your own airframe. Manage the battlespace through an interactive panoramic cockpit.
+
+[!NOTE]
+Vector is not intended to be a strictly realistic recreation of the present-day F-35A. Creative liberties have been taken to integrate the aircraft into Nuclear Option’s fictional technological setting.
+
+Navigation
+
+* Aircraft Specifications
+* Features
+* Controls
+* Installation
+* Mod Compatibility
+* Configuration
+* Early Access
+* AI Disclosure
+* Source Code & Licensing
+* Credits
+
+⸻
 
 Aircraft Specifications
 
-Specification	Configuration
-Aircraft	F-35A Vector 
-Role	Stealth multirole fighter
+System	Configuration
+Designation	F-35A Vector
+Role	Advanced stealth multirole fighter
 Radar	APG-85
 Reference radar range	150 km
-Electronic warfare	ASQ-239
+Electronic warfare	AN/ASQ-239
+Distributed aperture system	AN/AAQ-37 DAS
+Active missile defence	ThNDR-inspired laser DIRCM
+DIRCM engagement range	~4 km
+DIRCM target switching delay	~0.5 seconds
 Internal armament	25 mm cannon
-Countermeasures	128 flares
-Active defence	Directed-energy laser
-Autonomous wingmen	4 per spawn
-Cockpit	Interactive panoramic display
+Flare capacity	128
+Combined ECM effectiveness	80%
+Collaborative combat aircraft	4 × Q-4
+Cockpit	Interactive panoramic touchscreen
+Aerial refuelling	Mercator Family integration
 
-All specifications refer to the in-game aircraft.
+All specifications refer exclusively to the fictional in-game aircraft.
 
 ⸻
 
 Features
 
-Airframe & Visuals
+01 / Airframe & Visuals
 
-* Custom F-35A airframe.
-* Animated canopy, landing gear, weapons bays and flight control surfaces.
+* Detailed F-35A fuselage and exterior model.
+* Animated canopy, landing gear and weapons bay doors.
+* Animated flight control surfaces.
 * Functional nose wheel steering.
 * USAF Gray and Aggressor liveries.
-* Illuminated formation lights.
+* Illuminated formation strip lights.
 * Custom aircraft icon and damage diagram.
-* Internal and external weapons configurations.
 
-Cockpit & Avionics
+02 / Stealth & Armament
 
-* Interactive panoramic cockpit touchscreen.
-* Custom cockpit startup sequence.
-* Standby flight instruments.
-* Engine and aircraft damage monitoring.
-* Tactical situation display.
-* Electronic warfare threat scope.
-* Dedicated wingman command interface.
-* Integrated targeting camera.
-* APG-85 radar.
+Vector is exceptionally difficult to detect when operating in its clean stealth configuration. However, sufficiently capable radars remain a threat.
 
-Helmet-Mounted Display
+* Configuration-dependent radar signature.
+* Independently configurable left and right internal weapons bays.
+* External wing and wingtip weapon stations.
+* Stealth and beast mode configurations.
+* Internal 25 mm cannon.
+* Expanded weapons compatibility through Eroge’s Missile Pack.
+
+[!TIP]
+Keep weapons internally mounted to take full advantage of Vector’s low-observable characteristics. External payloads increase the aircraft’s radar signature.
+
+03 / Panoramic Cockpit Display
+
+An interactive panoramic touchscreen providing access to aircraft systems and tactical information.
+
+Display Page	Function
+Flight	Standby flight instruments
+Engine	Engine and propulsion monitoring
+Damage	Aircraft systems and structural condition
+Situation	Tactical situational awareness
+Threat	Electronic warfare and threat monitoring
+Wingman	Collaborative combat aircraft management
+Targeting	Integrated targeting camera
+
+The cockpit also features a custom startup sequence, configurable measurement units and an integrated APG-85 radar.
+
+[!TIP]
+Hold Right Ctrl and use your mouse to interact with the panoramic touchscreen. This can also be used to skip the cockpit startup sequence.
+
+04 / AN/AAQ-37 Distributed Aperture System
+
+See beyond the physical limitations of the cockpit.
+
+Imaging capabilities
+
+* See-through airframe functionality.
+* Night vision and thermal imaging.
+* White Hot, Black Hot and Ironbow thermal palettes.
+* Adjustable magnification: x1, x2 and x4.
+* Adjustable display window size.
+* Thermal target highlighting.
+
+Helmet-mounted threat awareness
 
 * Incoming missile tracking.
 * Estimated missile time to impact.
 * Off-screen threat indicators.
-* See-through airframe functionality.
-* Night vision and thermal imaging.
-* White Hot, Black Hot and Ironbow thermal palettes.
-* Adjustable magnification and display size.
-* Thermal target highlighting.
 
-Defensive Systems
+[!WARNING]
+Other helmet-mounted display and optical system mods, including Oculus Optical Systems, may conflict with Vector’s DAS implementation. Compatibility has not yet been tested.
 
-* ASQ-239 electronic warfare suite with three operating modes.
-* Nose-mounted directed-energy missile defence system.
-* 128 flares with automatic deployment.
-* Enhanced radar jamming capabilities.
-* Integrated missile threat monitoring.
+05 / Directed Infrared Countermeasures
 
-Autonomous Loyal Wingmen
+A nose-mounted directed-energy defence system capable of destroying incoming munitions before they reach the aircraft.
+
+Parameter	Value
+Engagement range	~4 km
+Target switching delay	~0.5 seconds
+Power source	Aircraft capacitor
+Activation	Automatic / manual toggle
+Damage sensitivity	Enabled
+
+The system automatically engages incoming threats while sufficient capacitor power is available.
+
+[!NOTE]
+Vector’s DIRCM takes inspiration from Northrop Grumman’s ThNDR concept. This fictional implementation does not represent a laser missile defence system fitted to operational F-35As.
+
+06 / AN/ASQ-239 Electronic Warfare Suite
+
+An integrated electronic warfare system designed to disrupt hostile sensors and radar-guided threats.
+
+* Automatic jamming of incoming active and semi-active radar-guided missiles.
+* Jamming of airborne, ground-based and naval radars.
+* Multiple electronic warfare operating modes.
+* Improved capacitor efficiency.
+* Integration with existing aircraft countermeasures.
+
+Operating Mode	Function
+OFF	Electronic warfare disabled
+AUTO	Automatic jamming, supporting up to four sources
+MAX	Increased jamming capacity, supporting up to six sources
+
+[!NOTE]
+The ASQ-239 implementation is a fictional interpretation of the real-world system. It is not intended to accurately reproduce classified capabilities.
+
+07 / Collaborative Combat Aircraft
 
 You are a flight of one. You do not have to fight as one.
 
-Deploy up to four autonomous combat drones per spawn, consisting of two strike drones and two electronic warfare drones.
+Vector can deploy up to four autonomous Q-4 collaborative combat aircraft per spawn.
 
-* Command drones to engage selected targets.
-* Recall deployed drones.
+Variant	Quantity	Role
+Q-4 Strike	2	Air-to-air and air-to-ground engagements
+Q-4 EW	2	Electronic warfare and missile jamming
+
+Deployment sequence
+
+STRIKE → EW → STRIKE → EW
+
+Wingman capabilities
+
+* Autonomous flight and combat behaviour.
+* Engagement of player-designated targets.
 * Air-to-air and air-to-ground strike capabilities.
-* Electronic warfare support.
-* Autonomous defensive behaviour against incoming missiles.
-* Continued autonomous operations following pilot ejection or aircraft destruction.
+* Independent radar and missile jamming.
+* Autonomous defensive behaviour.
+* Recall functionality.
+* Continued combat operations following pilot ejection or aircraft destruction.
 
-Weapons & Stealth
+Sacrifice behaviour
 
-* Internal 25 mm cannon.
-* Independently configurable internal weapons bays.
-* External wing and wingtip weapon stations.
-* Stealth and beast mode configurations.
-* Configuration-dependent radar signature.
-* Compatibility with additional third-party weapons.
+Wingmen can physically intercept incoming missiles to protect the player aircraft, sacrificing themselves in the process.
 
-Dynamic Damage Model
+Yes, your wingmen can quite literally take a missile for you.
+
+08 / Expanded Countermeasures
+
+* Increased flare capacity to 128.
+* Automatic flare deployment against infrared-guided missiles.
+* Combined ECM effectiveness of 80%.
+* Expanded capacitor capacity.
+* Reduced power consumption from electronic warfare and ECM systems.
+
+09 / Dynamic Damage Model
 
 Aircraft damage extends beyond a conventional health bar.
 
-* Torn airframe skin.
-* Detachable wing, tail and landing gear sections.
-* Exploding aircraft debris.
-* Control surface failures and jamming.
-* Degraded engine performance.
-* Damage-dependent radar, laser defence and helmet display functionality.
+Damage Category	Effects
+Structural	Torn airframe skin, detachable wings, tail and landing gear
+Debris	Detached and exploding aircraft components
+Flight controls	Control surface failures and jamming
+Propulsion	Degraded engine performance
+Avionics	Degraded radar and helmet display functionality
+Defensive systems	Reduced or disabled DIRCM functionality
 
 ⸻
 
 Controls
 
-Key	Function	Default
-/	Cycle electronic warfare: Off / Auto / Max	Auto
-\	Toggle laser missile defence	On
-;	Toggle automatic flares	On
-[	Toggle helmet threat overlay	On
-]	Cycle see-through mode: Off / NV / Thermal	Off
-'	Cycle thermal colour palette	White Hot
-=	Cycle see-through magnification: x1 / x2 / x4	x1
--	Toggle see-through display size	Normal
-0	Toggle thermal target highlighting	On
+Key	Function	Default at Spawn
+/	Cycle EW: Off / Auto / Max	AUTO
+\	Toggle DIRCM	ON
+;	Toggle automatic flares	ON
+[	Toggle helmet threat overlay	ON
+]	Cycle DAS: Off / NV / Thermal	OFF
+'	Cycle thermal colour palette	WHITE HOT
+=	Cycle DAS magnification	x1
+-	Toggle DAS display size	NORMAL
+0	Toggle thermal target highlighting	ON
 Right Ctrl + Left Click	Interact with touchscreen / skip startup	N/A
-.	Deploy wingman drone (above 60 m)	N/A
+.	Deploy Q-4 wingman	N/A
 ,	Command wingmen to engage or recall	N/A
 
-Standard flight, weapons, landing gear and canopy controls use your existing Nuclear Option bindings.
+[!IMPORTANT]
+Wingman deployment requires an altitude above 60 metres. Standard flight, weapons, landing gear and canopy controls use your existing Nuclear Option bindings.
 
 All custom keybinds can be changed through the configuration files.
 
@@ -140,26 +236,36 @@ Installation
 
 Requirements
 
-* Nuclear Option
-* BepInEx
-* .NET SDK (only required when building through the source installer)
-
-Optional Dependencies
-
-Mod	Functionality
-Mercator Family	Air-to-air refuelling support (untested)
-Eroge’s Missile Pack	Additional compatible internal weapons and racks
+Dependency	Requirement
+Nuclear Option	Required
+BepInEx	Required
+Blueprinter	Latest compatible version
+.NET SDK	Only required for the source installer
 
 Installation Instructions
 
+[!IMPORTANT]
 Detailed installation instructions will be published alongside the public release.
 
 Uninstallation
 
-Remove the following files from BepInEx/plugins:
+Remove the following files from your BepInEx/plugins directory:
 
 * F35A.Vector.dll
 * F35A.Wingman.dll
+
+⸻
+
+Mod Compatibility
+
+Mod	Integration	Status
+Mercator Family	Air-to-air refuelling	UNTESTED
+Eroge’s Missile Pack	Additional weapons and internal bay racks	PARTIALLY TESTED
+Oculus Optical Systems	Helmet-mounted optical systems	POTENTIAL CONFLICT
+Other HMD mods	Helmet-mounted displays	UNKNOWN
+
+[!TIP]
+Want Vector to support another mod? Open an issue and include a link to the relevant GitHub repository. Compatibility requests are welcome.
 
 ⸻
 
@@ -167,48 +273,88 @@ Configuration
 
 Press F1 in-game and locate the mod within the configuration menu.
 
-Alternatively, configuration files can be accessed directly through BepInEx/config.
+Alternatively, configuration files can be accessed directly through:
+
+BepInEx/config/
 
 Configuration File	Contents
 vector2080.fs12.cfg	Aircraft systems, keybinds, display settings, measurement units and damage
-vector2080.wingman.cfg	Autonomous wingman settings
+vector2080.wingman.cfg	Autonomous wingman configuration
 
 ⸻
 
 Early Access
 
-The F-35A is currently under active development. Features, aircraft behaviour, visuals and performance are subject to change.
+Vector is not quite at a stage where I would consider it a finished aircraft, but I would rather let interested players experience it now than keep it indefinitely in development.
+
+Cordyard gets early access, with a wider NOMF release planned once the aircraft reaches a more stable state and distribution requirements have been satisfied.
 
 Known Limitations
 
-* Multiplayer compatibility has not been tested and is not guaranteed.
+[!CAUTION]
+Multiplayer compatibility has not been tested. The mod is currently intended primarily for single-player use.
+
 * Certain cockpit display elements are decorative.
 * Some warning indicators are only functional during the cockpit TEST sequence.
 * Air-to-air refuelling compatibility remains untested.
 * Visual and animation inconsistencies may be present.
+* Third-party weapon compatibility is not fully validated.
+* Other HMD mods may cause conflicts.
 
-Bug Reports
+Development Roadmap
 
-If you encounter a bug, please open an issue or contact the mod author directly.
+* [x]	Custom F-35A airframe
+* [x]	Stealth and external weapons configurations
+* [x]	Interactive panoramic cockpit
+* [x]	Night vision and thermal DAS
+* [x]	Directed-energy missile defence
+* [x]	Integrated electronic warfare
+* [x]	Autonomous Q-4 loyal wingmen
+* [x]	Dynamic damage model
+* [ ]	Further animation and visual refinement
+* [ ]	Cockpit functionality improvements
+* [ ]	Expanded weapons compatibility testing
+* [ ]	Third-party mod compatibility testing
+* [ ]	Multiplayer investigation
+* [ ]	Public NOMF release, subject to approval
+* [ ]	Full source code release
 
-Where possible, include:
+Bug Reports & Suggestions
 
-* A description of the issue.
+If you encounter a bug, please open an issue or contact me directly.
+
+Please include the following where possible:
+
+* Mod version.
+* Description of the issue.
 * Steps to reproduce it.
 * Screenshots or recordings.
+* List of other installed mods.
+
+Relevant log files
+
 * BepInEx/LogOutput.log
 * Player.log
-* build.log (for installation or compilation issues).
+* build.log (installation or compilation issues)
 
-Feedback, suggestions and constructive criticism are welcome.
+Feedback, suggestions and constructive criticism are always welcome.
 
 ⸻
 
 AI Disclosure
 
-This project was developed with substantial assistance from Anthropic’s Claude and OpenAI’s ChatGPT.
+[!IMPORTANT]
+This project was developed with substantial assistance from generative artificial intelligence.
 
-Generative AI was used throughout development, including C# programming, debugging, feature implementation, Blender workflows and animation development.
+AI-assisted development included:
+
+* C# programming.
+* Feature implementation.
+* Debugging and troubleshooting.
+* Blender modelling workflows.
+* Animation development.
+
+The aircraft’s animations were developed through a combination of manual work and AI-assisted workflows in Blender.
 
 The project’s creative direction, feature selection, design decisions and development objectives were determined by the mod author.
 
@@ -218,56 +364,53 @@ This disclosure is provided in the interest of transparency.
 
 ⸻
 
-Source Code
+Source Code & Licensing
 
-The source code is planned for public release once the project exits early access.
+Source Code Availability
+
+The source code will be made publicly available once Vector exits early access.
 
 The current codebase remains experimental and undergoes frequent structural changes. Until development reaches a more stable stage, the mod will primarily be distributed through compiled DLL releases.
 
-Licence
+I cannot guarantee that I will always be available to maintain this project. Releasing the source code will allow the community to continue maintaining, improving and expanding Vector in the future.
+
+MIT Licence
 
 Original code developed for this project is licensed under the MIT License.
 
-Subject to the terms of the licence, you are free to:
-
-* Use the software privately or commercially.
-* Modify and adapt the source code when available.
-* Distribute original or modified versions.
-* Incorporate the code into other projects.
-
-The original copyright and licence notices must be retained.
-
-Third-party models, textures, assets and dependencies remain subject to their respective licences and are not automatically covered by this project’s MIT License.
+Permissions	Conditions	Limitations
+Commercial use	Retain copyright notice	No warranty
+Modification	Retain licence notice	No liability
+Distribution		
+Private use		
 
 See LICENSE for the full licence terms.
 
+[!WARNING]
+Third-party models, textures, assets and dependencies are not automatically covered by this project’s MIT License. The aircraft model’s original provenance and redistribution rights require verification before unrestricted public distribution.
+
 ⸻
 
-Credits & Acknowledgements
+Credits
 
 Contributor	Contribution
 GrabowMar	WingCommand (MIT), reference for drone spawning and AI behaviour
 jptecr2314	Mercator Family (MIT), air-to-air refuelling integration
-MarineRaider01	Additional weapons compatibility
-Jeyhun1985	Original F-35A model (Creative Commons)
+MarineRaider01	Eroge’s Missile Pack, additional weapons compatibility
+Jeyhun1985	Source listing for the F-35A aircraft model
 Anthropic	Claude, AI-assisted development
 OpenAI	ChatGPT, AI-assisted development
 Shockfront Studios	Nuclear Option
+Cordyard Community	Early access and community feedback
 
 ⸻
 
 Disclaimer
 
-This is an unofficial, community-developed modification for Nuclear Option. It is not affiliated with or endorsed by Lockheed Martin or Shockfront Studios.
+F-35A Vector is an unofficial, community-developed modification for Nuclear Option. It is not affiliated with or endorsed by Lockheed Martin, Northrop Grumman or Shockfront Studios.
 
 The aircraft’s capabilities are fictionalised for gameplay purposes and should not be interpreted as an accurate representation of real-world military systems.
 
 ⸻
 
-<div align="center">
-
-THE BATTLESPACE HAS EVOLVED.
-
-SO HAS THE LIGHTNING.
-
-</div>
+THE BATTLESPACE HAS EVOLVED. SO HAS THE LIGHTNING.
