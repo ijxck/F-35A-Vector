@@ -43,8 +43,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 
 **Weapons and performance**
 - Internal bays with separate left and right loadout slots, plus wing and wingtip stations
-- Internal gun firing from the F-35 gun port
-- 35% more engine thrust and 50% less fuel burn than the base aircraft
+- Internal 25mm gun
 
 **Loyal wingmen**
 - Four drones per spawn, launched in the order strike, EW, strike, EW
@@ -58,7 +57,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 ## Requirements
 
 - Nuclear Option with BepInEx
-- .NET SDK (the installer builds the mod on your PC)
+- .NET SDK (the installer builds the mod on your PC) *only if your using the installer from the source files
 
 **Optional**
 - [Mercator Family](https://github.com/jptecr2314/Mercator-Family) and its Blueprinter requirement, for air-to-air refuelling (radial menu: REFUEL > Request Refueling)
@@ -73,8 +72,8 @@ To be updated before launch.
 ## Configuration
 
 Settings are in `BepInEx\config`:
-- `isaac.vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
-- `isaac.vector2080.wingman.cfg`: drones
+- vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
+- vector2080.wingman.cfg`: drones
 
 ## Early access notes
 
