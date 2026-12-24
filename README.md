@@ -91,6 +91,13 @@ Settings are in `BepInEx\config`:
 - Some display labels are decorative, and a few warning lamps only light during TEST.
 - When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
 
+## Source Code
+
+![Source Code](https://img.shields.io/badge/Source%20code-After%20early%20access-8A63D2)
+
+The source code for this mod will be released when the mod 
+exits early access, right now it's a bit unstable and constantly changing. The DLL's should run fine though.
+
 ## Credits
 
 - Drone spawn and AI calls follow GrabowMar's WingCommand (MIT)
