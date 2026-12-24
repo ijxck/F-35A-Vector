@@ -1,3 +1,15 @@
+## AI Disclosure
+
+![AI Assisted](https://img.shields.io/badge/AI--assisted-Claude-8A63D2)
+![AI Assisted](https://img.shields.io/badge/AI--assisted-Claude%20%2B%20ChatGPT-8A63D2)
+
+This mod was developed with help from AI (Anthropic's Claude and OpenAI's ChatGPT), 
+including C# code and feature implementation. Feature direction 
+and design choices were made by the mod author. The model and animations were done in Blender with AI assistance. 
+
+You have been warned, if you do not support AI use in this way you are entitled to not interact with this work 
+
+
 # F-35A: Early Access (v0.54.6)
 
 The F-35A is a stealth fighter that never has to fight alone. Launch up to four loyal wingman drones to strike targets and jam threats. A nose laser burns down incoming missiles, the panoramic touchscreen puts the battle at your fingertips, and night vision and thermal let you see through your own airframe. When hit, its skin tears and whole sections break away.
