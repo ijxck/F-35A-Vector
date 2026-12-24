@@ -41,7 +41,6 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 - Internal bays with separate left and right loadout slots, plus wing and wingtip stations
 - Internal gun firing from the F-35 gun port
 - 35% more engine thrust and 50% less fuel burn than the base aircraft
-- Arresting hook
 
 **Loyal wingmen**
 - Four drones per spawn, launched in the order strike, EW, strike, EW
