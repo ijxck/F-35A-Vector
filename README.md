@@ -8,7 +8,7 @@ and design choices were made by the mod author. The model and animations were do
 You have been warned, if you do not support AI use in this way you are entitled to not interact with this work 
 
 
-# F-35A: Early Access (v0.54.6)
+# F-35A: Early Access (v0.57.2)
 
 The F-35A is a stealth fighter that never has to fight alone. Launch up to four loyal wingman drones to strike targets and jam threats. A nose laser burns down incoming missiles, the panoramic touchscreen puts the battle at your fingertips, and night vision and thermal let you see through your own airframe. When hit, its skin tears and whole sections break away.
 
