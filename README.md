@@ -1,108 +1,273 @@
-## AI Disclosure
-![AI Assisted](https://img.shields.io/badge/AI--assisted-Claude%20%2B%20ChatGPT-8A63D2)
+<div align="center">
 
-This mod was developed with help from AI (Anthropic's Claude and OpenAI's ChatGPT), 
-including C# code and feature implementation. Feature direction 
-and design choices were made by the mod author. The model and animations were done in Blender with AI assistance. 
+F-35A VECTOR 2080
 
-You have been warned, if you do not support AI use in this way you are entitled to not interact with this work 
+First look. First shot. Never alone.
 
+</div>
 
-# F-35A: Early Access (v0.57.2)
+⸻
 
-The F-35A is a stealth fighter that never has to fight alone. Launch up to four loyal wingman drones to strike targets and jam threats. A nose laser burns down incoming missiles, the panoramic touchscreen puts the battle at your fingertips, and night vision and thermal let you see through your own airframe. When hit, its skin tears and whole sections break away.
+Overview
 
-## Controls
+The F-35A Vector brings a new generation of aerial warfare to Nuclear Option.
 
-| Key | Action | Default at spawn |
-|---|---|---|
-| `/` | Cycle ASQ-239 electronic warfare: Off / Auto / Max | Auto |
-| `\` | Laser defence (DIRCM) on/off | On |
-| `;` | Automatic flares on/off | On |
-| `[` | Helmet missile overlay on/off (cockpit view) | On |
-| `]` | Cycle see-through view: Off / Night vision / Thermal (cockpit view) | Off |
-| `'` | Cycle thermal palette: White hot / Black hot / Ironbow (thermal view) | White hot |
-| `=` | Cycle see-through zoom: x1 / x2 / x4 (see-through view) | x1 |
-| `-` | Switch see-through window size: Normal / Large (see-through view) | Normal |
-| `0` | Thermal target boxes on/off (thermal view) | On |
-| `Right Ctrl` (hold) + left click | Use the cockpit touchscreen; also skips its startup sequence | |
-| `.` | Launch a wingman drone (above 60 m) | |
-| `,` | Send drones at your selected target, or recall them | |
+Built around stealth, sensor fusion, electronic warfare and autonomous combat systems, this interpretation of the F-35A expands beyond the capabilities of its real-world counterpart, exploring what the aircraft could become in a future battlespace.
 
-Flight, weapons, gear and canopy use your normal game bindings. All keys above can be rebound in the config files.
+Command autonomous wingmen, intercept incoming missiles with directed-energy defences, operate an interactive panoramic cockpit and maintain situational awareness through an advanced helmet-mounted display.
 
-## Features
+This is not intended to be a strictly realistic recreation of the F-35A. It is a fictional, next-generation evolution of the aircraft, designed around the gameplay and technological setting of Nuclear Option.
 
-**Airframe and visuals**
-- F-35A exterior with animated canopy, gear, bay doors, control surfaces and nose wheel steering
-- USAF Gray and Aggressor liveries
-- Formation strip lights (lit with gear down)
-- Custom name, icon and damage diagram
+Aircraft Specifications
 
-**Cockpit and sensors**
-- Panoramic touchscreen display with startup sequence, standby flight display, engine and damage status, situation display, threat scope, wingman page and targeting camera
-- Helmet threat overlay with time to impact and off-screen arrows
-- Night vision and white-hot thermal see-through window
-- APG-85 radar (150 km against the reference target)
+Specification	Configuration
+Aircraft	F-35A Vector 
+Role	Stealth multirole fighter
+Radar	APG-85
+Reference radar range	150 km
+Electronic warfare	ASQ-239
+Internal armament	25 mm cannon
+Countermeasures	128 flares
+Active defence	Directed-energy laser
+Autonomous wingmen	4 per spawn
+Cockpit	Interactive panoramic display
 
-**Defence**
-- ASQ-239 electronic warfare against radars and radar-guided missiles
-- Nose-mounted laser that destroys incoming missiles
-- 128 flares with automatic release against infrared missiles
-- Stronger, more power-efficient radar jammer
+All specifications refer to the in-game aircraft.
 
-**Weapons and performance**
-- Internal bays with separate left and right loadout slots, plus wing and wingtip stations
-- Internal 25mm gun
+⸻
 
-**Loyal wingmen**
-- Four drones per spawn, launched in the order strike, EW, strike, EW
-- Strike drones carry air or ground weapons; EW drones jam missiles and radars
-- Drones can defend you from incoming missiles and attack nearby enemies if you are shot down or eject
+Features
 
-**Damage model**
-- Torn skin, breakaway wing, tail and gear sections, and exploding debris
-- Damage can jam control surfaces and degrade thrust, radar, DIRCM and the helmet overlay
+Airframe & Visuals
 
-## Requirements
+* Custom F-35A airframe.
+* Animated canopy, landing gear, weapons bays and flight control surfaces.
+* Functional nose wheel steering.
+* USAF Gray and Aggressor liveries.
+* Illuminated formation lights.
+* Custom aircraft icon and damage diagram.
+* Internal and external weapons configurations.
 
-- Nuclear Option with BepInEx
-- .NET SDK (the installer builds the mod on your PC) *only if your using the installer from the source files
+Cockpit & Avionics
 
-**Optional**
-- [Mercator Family](https://github.com/jptecr2314/Mercator-Family), for air to air refueling (untested btw)
-- [ErogeWeaponPack](https://github.com/MarineRaider01/Eroge-s-Missile-Pack/releases), for extra internal bay racks made compatible
+* Interactive panoramic cockpit touchscreen.
+* Custom cockpit startup sequence.
+* Standby flight instruments.
+* Engine and aircraft damage monitoring.
+* Tactical situation display.
+* Electronic warfare threat scope.
+* Dedicated wingman command interface.
+* Integrated targeting camera.
+* APG-85 radar.
 
-## Installation
+Helmet-Mounted Display
 
-To be updated before launch.
+* Incoming missile tracking.
+* Estimated missile time to impact.
+* Off-screen threat indicators.
+* See-through airframe functionality.
+* Night vision and thermal imaging.
+* White Hot, Black Hot and Ironbow thermal palettes.
+* Adjustable magnification and display size.
+* Thermal target highlighting.
 
-**Uninstall:** delete `F35A.Vector.dll` and `F35A.Wingman.dll` from `BepInEx\plugins`.
+Defensive Systems
 
-## Configuration
-Press f1 and find this mod in the settings menu.
+* ASQ-239 electronic warfare suite with three operating modes.
+* Nose-mounted directed-energy missile defence system.
+* 128 flares with automatic deployment.
+* Enhanced radar jamming capabilities.
+* Integrated missile threat monitoring.
 
-Settings are in `BepInEx\config`:
-- `vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
-- `vector2080.wingman.cfg`: drones
+Autonomous Loyal Wingmen
 
-## Early access notes
+You are a flight of one. You do not have to fight as one.
 
-- Untested in multiplayer, don't think it'll work.
-- Some display labels are decorative, and a few warning lamps only light during TEST.
-- When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
+Deploy up to four autonomous combat drones per spawn, consisting of two strike drones and two electronic warfare drones.
 
-*If there are any issues or bugs please reach out to me 
+* Command drones to engage selected targets.
+* Recall deployed drones.
+* Air-to-air and air-to-ground strike capabilities.
+* Electronic warfare support.
+* Autonomous defensive behaviour against incoming missiles.
+* Continued autonomous operations following pilot ejection or aircraft destruction.
 
-## Source Code
+Weapons & Stealth
 
-![Source Code](https://img.shields.io/badge/Source%20code-After%20early%20access-8A63D2)
+* Internal 25 mm cannon.
+* Independently configurable internal weapons bays.
+* External wing and wingtip weapon stations.
+* Stealth and beast mode configurations.
+* Configuration-dependent radar signature.
+* Compatibility with additional third-party weapons.
 
-The source code for this mod will be released when the mod 
-exits early access, right now it's a bit unstable and constantly changing. The DLL's should run fine though.
+Dynamic Damage Model
 
-## Credits
+Aircraft damage extends beyond a conventional health bar.
 
-- Drone spawn and AI calls follow GrabowMar's WingCommand (MIT)
-- Refuelling support works with Mercator Family by jptecr2314 (MIT)
-- [F-35A Model by Jeyhun1985](https://sketchfab.com/3d-models/f-35a-lightning-ii-8f7f6386f242492caccbf0e9aee4d023) (CC)
+* Torn airframe skin.
+* Detachable wing, tail and landing gear sections.
+* Exploding aircraft debris.
+* Control surface failures and jamming.
+* Degraded engine performance.
+* Damage-dependent radar, laser defence and helmet display functionality.
+
+⸻
+
+Controls
+
+Key	Function	Default
+/	Cycle electronic warfare: Off / Auto / Max	Auto
+\	Toggle laser missile defence	On
+;	Toggle automatic flares	On
+[	Toggle helmet threat overlay	On
+]	Cycle see-through mode: Off / NV / Thermal	Off
+'	Cycle thermal colour palette	White Hot
+=	Cycle see-through magnification: x1 / x2 / x4	x1
+-	Toggle see-through display size	Normal
+0	Toggle thermal target highlighting	On
+Right Ctrl + Left Click	Interact with touchscreen / skip startup	N/A
+.	Deploy wingman drone (above 60 m)	N/A
+,	Command wingmen to engage or recall	N/A
+
+Standard flight, weapons, landing gear and canopy controls use your existing Nuclear Option bindings.
+
+All custom keybinds can be changed through the configuration files.
+
+⸻
+
+Installation
+
+Requirements
+
+* Nuclear Option
+* BepInEx
+* .NET SDK (only required when building through the source installer)
+
+Optional Dependencies
+
+Mod	Functionality
+Mercator Family	Air-to-air refuelling support (untested)
+Eroge’s Missile Pack	Additional compatible internal weapons and racks
+
+Installation Instructions
+
+Detailed installation instructions will be published alongside the public release.
+
+Uninstallation
+
+Remove the following files from BepInEx/plugins:
+
+* F35A.Vector.dll
+* F35A.Wingman.dll
+
+⸻
+
+Configuration
+
+Press F1 in-game and locate the mod within the configuration menu.
+
+Alternatively, configuration files can be accessed directly through BepInEx/config.
+
+Configuration File	Contents
+vector2080.fs12.cfg	Aircraft systems, keybinds, display settings, measurement units and damage
+vector2080.wingman.cfg	Autonomous wingman settings
+
+⸻
+
+Early Access
+
+The F-35A is currently under active development. Features, aircraft behaviour, visuals and performance are subject to change.
+
+Known Limitations
+
+* Multiplayer compatibility has not been tested and is not guaranteed.
+* Certain cockpit display elements are decorative.
+* Some warning indicators are only functional during the cockpit TEST sequence.
+* Air-to-air refuelling compatibility remains untested.
+* Visual and animation inconsistencies may be present.
+
+Bug Reports
+
+If you encounter a bug, please open an issue or contact the mod author directly.
+
+Where possible, include:
+
+* A description of the issue.
+* Steps to reproduce it.
+* Screenshots or recordings.
+* BepInEx/LogOutput.log
+* Player.log
+* build.log (for installation or compilation issues).
+
+Feedback, suggestions and constructive criticism are welcome.
+
+⸻
+
+AI Disclosure
+
+This project was developed with substantial assistance from Anthropic’s Claude and OpenAI’s ChatGPT.
+
+Generative AI was used throughout development, including C# programming, debugging, feature implementation, Blender workflows and animation development.
+
+The project’s creative direction, feature selection, design decisions and development objectives were determined by the mod author.
+
+AI assistance is an intentional part of this project’s development process. If you do not support the use of generative AI in this capacity, you are entirely free to refrain from downloading or interacting with this project.
+
+This disclosure is provided in the interest of transparency.
+
+⸻
+
+Source Code
+
+The source code is planned for public release once the project exits early access.
+
+The current codebase remains experimental and undergoes frequent structural changes. Until development reaches a more stable stage, the mod will primarily be distributed through compiled DLL releases.
+
+Licence
+
+Original code developed for this project is licensed under the MIT License.
+
+Subject to the terms of the licence, you are free to:
+
+* Use the software privately or commercially.
+* Modify and adapt the source code when available.
+* Distribute original or modified versions.
+* Incorporate the code into other projects.
+
+The original copyright and licence notices must be retained.
+
+Third-party models, textures, assets and dependencies remain subject to their respective licences and are not automatically covered by this project’s MIT License.
+
+See LICENSE for the full licence terms.
+
+⸻
+
+Credits & Acknowledgements
+
+Contributor	Contribution
+GrabowMar	WingCommand (MIT), reference for drone spawning and AI behaviour
+jptecr2314	Mercator Family (MIT), air-to-air refuelling integration
+MarineRaider01	Additional weapons compatibility
+Jeyhun1985	Original F-35A model (Creative Commons)
+Anthropic	Claude, AI-assisted development
+OpenAI	ChatGPT, AI-assisted development
+Shockfront Studios	Nuclear Option
+
+⸻
+
+Disclaimer
+
+This is an unofficial, community-developed modification for Nuclear Option. It is not affiliated with or endorsed by Lockheed Martin or Shockfront Studios.
+
+The aircraft’s capabilities are fictionalised for gameplay purposes and should not be interpreted as an accurate representation of real-world military systems.
+
+⸻
+
+<div align="center">
+
+THE BATTLESPACE HAS EVOLVED.
+
+SO HAS THE LIGHTNING.
+
+</div>
