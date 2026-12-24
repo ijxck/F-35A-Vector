@@ -34,7 +34,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 ## Features
 
 **Airframe and visuals**
-- F-35A exterior with a detailed pilot, animated canopy, gear, bay doors, control surfaces and nose wheel steering
+- F-35A exterior with animated canopy, gear, bay doors, control surfaces and nose wheel steering
 - USAF Gray and Aggressor liveries
 - Formation strip lights (lit with gear down)
 - Custom name, icon and damage diagram
@@ -70,8 +70,8 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 - .NET SDK (the installer builds the mod on your PC) *only if your using the installer from the source files
 
 **Optional**
-- [Mercator Family](https://github.com/jptecr2314/Mercator-Family) and its Blueprinter requirement, for air-to-air refuelling (radial menu: REFUEL > Request Refueling)
-- ErogeWeaponPack, for extra internal bay racks
+- [Mercator Family](https://github.com/jptecr2314/Mercator-Family), for air to air refueling (untested btw)
+- [ErogeWeaponPack](https://github.com/MarineRaider01/Eroge-s-Missile-Pack/releases), for extra internal bay racks made compatible
 
 ## Installation
 
@@ -80,6 +80,7 @@ To be updated before launch.
 **Uninstall:** delete `F35A.Vector.dll` and `F35A.Wingman.dll` from `BepInEx\plugins`.
 
 ## Configuration
+Press f1 and find this mod in the settings menu.
 
 Settings are in `BepInEx\config`:
 - vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
@@ -90,6 +91,8 @@ Settings are in `BepInEx\config`:
 - Untested in multiplayer, don't think it'll work.
 - Some display labels are decorative, and a few warning lamps only light during TEST.
 - When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
+
+*If there are any issues or bugs please reach out to me 
 
 ## Source Code
 
