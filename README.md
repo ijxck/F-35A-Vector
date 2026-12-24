@@ -1,6 +1,4 @@
 ## AI Disclosure
-
-![AI Assisted](https://img.shields.io/badge/AI--assisted-Claude-8A63D2)
 ![AI Assisted](https://img.shields.io/badge/AI--assisted-Claude%20%2B%20ChatGPT-8A63D2)
 
 This mod was developed with help from AI (Anthropic's Claude and OpenAI's ChatGPT), 
