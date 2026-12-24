@@ -10,7 +10,6 @@ A new stealth fighter for Nuclear Option that never has to fight alone.
 - **Burn missiles down:** a nose laser destroys incoming threats.
 - **See through your jet:** a night vision or thermal window looks past your own airframe.
 - **Fly a modern cockpit:** run the panoramic display as a touchscreen.
-- **Feel every hit:** skin tears open and whole sections break away.
 
 ## Controls
 
@@ -31,8 +30,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 
 **Airframe and visuals**
 - F-35A exterior with a detailed pilot, animated canopy, gear, bay doors, control surfaces and nose wheel steering
-- USAF Gray and Aggressor liveries
-- Formation strip lights (lit with gear down)
+- USAF Gray and Aggressor liveries (livery templates included with source)
 - Custom name, icon and damage diagram
 
 **Cockpit and sensors**
@@ -50,7 +48,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 
 **Weapons and performance**
 - Internal bays with separate left and right loadout slots, plus wing and wingtip stations
-- Internal gun firing from the F-35 gun port
+- 25mm Internal gun 
 - 35% more engine thrust and 50% less fuel burn than the base aircraft
 - Arresting hook
 
@@ -60,18 +58,12 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 - Strike drones can sacrifice themselves to intercept a missile
 - Drones can defend you from incoming missiles and attack nearby enemies if you are shot down or eject
 
-**Damage model**
-- Torn skin, breakaway wing, tail and gear sections, and exploding debris
-- Damage can jam control surfaces and degrade thrust, radar, DIRCM and the helmet overlay
 
 ## Requirements
 
 - Nuclear Option with BepInEx
 - .NET SDK (the installer builds the mod on your PC)
 
-**Optional**
-- [Mercator Family](https://github.com/jptecr2314/Mercator-Family) and its Blueprinter requirement, for air-to-air refuelling (radial menu: REFUEL > Request Refueling)
-- Eroge's weapon pack, for extra internal bay racks (not fully tested)
 
 ## Installation
 
@@ -103,6 +95,5 @@ Made in collaboration with OpenAI's ChatGPT and Anthropic's Claude. Animations a
 
 ## Credits
 
-- F-35A model: [F-35A Lightning II on Sketchfab](https://sketchfab.com/3d-models/f-35a-lightning-ii-8f7f6386f242492caccbf0e9aee4d023), reportedly originating from War Thunder
+- F-35A model: [F-35A Lightning II on Sketchfab](https://sketchfab.com/3d-models/f-35a-lightning-ii-8f7f6386f242492caccbf0e9aee4d023), originating from War Thunder
 - Drone spawn and AI calls follow GrabowMar's WingCommand (MIT)
-- Refuelling support works with Mercator Family by jptecr2314 (MIT)
