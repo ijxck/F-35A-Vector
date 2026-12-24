@@ -11,6 +11,10 @@ The F-35A is a stealth fighter that never has to fight alone. Launch up to four 
 | `;` | Automatic flares on/off | On |
 | `[` | Helmet missile overlay on/off (cockpit view) | On |
 | `]` | Cycle see-through view: Off / Night vision / Thermal (cockpit view) | Off |
+| `'` | Cycle thermal palette: White hot / Black hot / Ironbow (thermal view) | White hot |
+| `=` | Cycle see-through zoom: x1 / x2 / x4 (see-through view) | x1 |
+| `-` | Switch see-through window size: Normal / Large (see-through view) | Normal |
+| `0` | Thermal target boxes on/off (thermal view) | On |
 | `Right Ctrl` (hold) + left click | Use the cockpit touchscreen; also skips its startup sequence | |
 | `.` | Launch a wingman drone (above 60 m) | |
 | `,` | Send drones at your selected target, or recall them | |
