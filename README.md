@@ -85,7 +85,7 @@ Settings are in `BepInEx\config`:
 
 - Test in single player. Remove the mod before joining multiplayer.
 - Some display labels are decorative, and a few warning lamps only light during TEST.
-- The see-through view may conflict with other helmet display mods. [Oculus Optical Systems](https://github.com/Domiyaaa/Oculus-Optical-Systems-Mod) in particular is untested and likely not to work, so please report what you see.
+- The see-through view may conflict with other helmet display mods, so please report what you see.
 - The source will be fully opened when ready, as long-term maintenance isn't guaranteed.
 
 ## AI disclosure
