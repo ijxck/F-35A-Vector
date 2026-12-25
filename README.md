@@ -20,7 +20,6 @@ A new stealth fighter for Nuclear Option that never has to fight alone.
 | `;` | Automatic flares on/off | On |
 | `[` | Helmet missile overlay on/off (cockpit view) | On |
 | `]` | Cycle see-through view: Off / Night vision / Thermal (cockpit view) | Off |
-| `Right Ctrl` (hold) + left click | Use the cockpit touchscreen; also skips its startup sequence | |
 | `.` | Launch a wingman drone (above 60 m) | |
 | `,` | Send drones at your selected target, or recall them | |
 
