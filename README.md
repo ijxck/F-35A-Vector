@@ -23,6 +23,9 @@ A new stealth fighter for Nuclear Option that never has to fight alone.
 | `RIGHT CTRL + Click` | Interact with MFD in cockpit | |
 | `.` | Launch a wingman drone (above 60 m) | |
 | `,` | Send drones at your selected target, or recall them | |
+| `HOME` | Activates MANUAL DIRCM mode, press again to go back to AUTO mode | |
+| `END` | Engages selected target with DIRCM | |
+| `L` | Deploys and retracts tailhook | |
 
 Flight, weapons, gear and canopy use your normal game bindings. All keys above can be rebound in the config files.
 
@@ -50,6 +53,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 - Internal bays with separate left and right loadout slots, plus wing and wingtip stations
 - 25mm Internal gun 
 - 35% more engine thrust and 50% less fuel burn than the base aircraft
+- MANUAL DIRCM can be used offensively, albeit only rated to destroy munitions, it's important to know that whilst DIRCM is on manual mode it will not automatically engage and swap targets.
 - Arresting hook
 
 **Loyal wingmen**
@@ -66,7 +70,14 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 
 
 ## Installation
+**Install from releases:**
+1. Download the listed files
+2. Put the listed files into `\Steam\steamapps\common\Nuclear Option\BepInEx\plugins`
+   
+*Make sure you unzip the liveries folder before putting it into* `plugins`
 
+
+**Install from source:**
 1. Close the game.
 2. Extract the whole ZIP.
 3. Run `Install.cmd`.
@@ -74,6 +85,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 The installer assumes the default Steam folder (`C:\Program Files (x86)\Steam\steamapps\common\Nuclear Option`).
 
 **Uninstall:** delete `F35A.Vector.dll` and `F35A.Wingman.dll` from `BepInEx\plugins`.
+*whether you delete the liveries folder is up to you*
 
 ## Configuration
 
