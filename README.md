@@ -11,6 +11,11 @@ A new stealth fighter for Nuclear Option that never has to fight alone.
 - **See through your jet:** a night vision or thermal window looks past your own airframe.
 - **Fly a modern cockpit:** run the panoramic display as a touchscreen.
 
+## AI disclosure
+
+Made in collaboration with OpenAI's ChatGPT and Anthropic's Claude. Animations are a mix of hand work and AI, done in Blender.
+- When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
+
 ## Controls
 
 | Key | Action | Default at spawn |
@@ -92,11 +97,6 @@ The installer assumes the default Steam folder (`C:\Program Files (x86)\Steam\st
 Settings are in `BepInEx\config`:
 - `vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
 - `vector2080.wingman.cfg`: drones
-
-## AI disclosure
-
-Made in collaboration with OpenAI's ChatGPT and Anthropic's Claude. Animations are a mix of hand work and AI, done in Blender.
-- When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
 
 ## Credits
 
