@@ -34,7 +34,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 **Airframe and visuals**
 - F-35A exterior with a detailed pilot, animated canopy, gear, bay doors, control surfaces and nose wheel steering
 - USAF Gray and Aggressor liveries (livery templates included with source)
-- Custom name, icon and damage diagram
+- Custom name, icon and damage 
 
 **Cockpit and sensors**
 - Panoramic touchscreen display with startup sequence, standby flight display, engine and damage status, situation display, threat scope, wingman page and targeting camera
@@ -44,7 +44,7 @@ Flight, weapons, gear and canopy use your normal game bindings. All keys above c
 - APG-85 radar (150 km against the reference target)
 
 **Defence**
-- AN/ASQ-239 electronic warfare: automatically jams radar-guided missiles (ARH and SARH) and hostile radars on land, sea and air. Auto handles up to 4 sources; Max handles up to 8 and also jams radars that haven't detected you yet
+- AN/ASQ-239X electronic warfare: automatically jams radar-guided missiles (ARH and SARH) and hostile radars on land, sea and air. Auto handles up to 4 sources; Max handles up to 8 and also jams radars that haven't detected you yet
 - DIRCM laser, inspired by Northrop Grumman's ThNDR, that destroys incoming missiles out to 5 km. It takes about 2 seconds of beam time per missile and drains the capacitor (not fitted to real F-35s)
 - 128 flares with automatic release against infrared missiles
 - Radar jammer is 50% more effective and uses 80% less power
@@ -92,13 +92,6 @@ The installer assumes the default Steam folder (`C:\Program Files (x86)\Steam\st
 Settings are in `BepInEx\config`:
 - `isaac.vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
 - `isaac.vector2080.wingman.cfg`: drones
-
-## Preview build notes
-
-- Test in single player. Remove the mod before joining multiplayer.
-- Some display labels are decorative, and a few warning lamps only light during TEST.
-- The see-through view may conflict with other helmet display mods, so please report what you see.
-- The source will be fully opened when ready, as long-term maintenance isn't guaranteed.
 
 ## AI disclosure
 
