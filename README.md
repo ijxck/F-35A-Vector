@@ -90,8 +90,8 @@ The installer assumes the default Steam folder (`C:\Program Files (x86)\Steam\st
 ## Configuration
 
 Settings are in `BepInEx\config`:
-- `isaac.vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
-- `isaac.vector2080.wingman.cfg`: drones
+- `vector2080.fs12.cfg`: aircraft, keys, display (including metric units) and damage
+- `vector2080.wingman.cfg`: drones
 
 ## AI disclosure
 
