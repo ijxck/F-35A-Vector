@@ -13,8 +13,8 @@ A new stealth fighter for Nuclear Option that never has to fight alone.
 
 ## AI disclosure
 
-Made in collaboration with OpenAI's ChatGPT and Anthropic's Claude. Animations are a mix of hand work and AI, done in Blender.
-- When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
+Made in collaboration with OpenAI's ChatGPT and Anthropic's Claude. Animations are a mix of hand work and AI, done in Blender. If you aren't into AI being used in this way feel free to disregard this mod, I think it's still worth giving this a shot! There is no malicious code included in this mod, have a look in the source code to see for yourself. 
+> When reporting a bug, attach `BepInEx\LogOutput.log` and `Player.log`, plus `build.log` for install problems.
 
 ## Controls
 
