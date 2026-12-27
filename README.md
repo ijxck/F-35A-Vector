@@ -1,4 +1,4 @@
-# F-35A Vector: Preview Build (v0.54.6)
+# F-35A Vector: Preview Build (v1.0.0)
 
 *Canonically upgraded to dominate the battlefield of the 2080s*
 
