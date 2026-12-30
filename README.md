@@ -11,6 +11,8 @@
 >
 > - **F-35A model:** [F-35A Lightning II on Sketchfab](https://sketchfab.com/3d-models/f-35a-lightning-ii-8f7f6386f242492caccbf0e9aee4d023), originating from War Thunder
 > - **Drone spawn and AI calls:** follow GrabowMar's WingCommand (MIT)
+> - **Head Tester:** DIA | Adrian
+> - **Thank you to anyone else who gave feedback on this mod**
 >
 > If there are any concerns regarding AI usage or the model, do feel free to reach out (**@devious_smexy** on Discord, always open for discussion). I understand if you choose not to use this mod because of how AI was used or the model. Unfortunately my hands are tied, as I do not have the time to learn coding, Unity and Blender to make mods. I hope you can understand that this mod was still made with human creative direction, tried my best to make this not slop, but of course you are entitled to your own opinion.
 
