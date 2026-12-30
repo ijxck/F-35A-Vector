@@ -1,6 +1,6 @@
 <div align="center">
 
-![AI Disclosure and Credits](https://img.shields.io/badge/AI_DISCLOSURE_%26_CREDITS-PLEASE_READ-red?style=for-the-badge)
+![AI Disclosure and Credits](https://img.shields.io/badge/AI_DISCLOSURE_%26_CREDITS-PLEASE_READ-red?style=for-the-badge) [![License](https://img.shields.io/badge/LICENSE-FREEWARE-blue?style=for-the-badge)](./LICENSE)
 
 </div>
 
